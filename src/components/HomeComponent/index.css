@@ -1,0 +1,67 @@
+/* Outer container styles */
+.inner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f5f5; /* Light gray background */
+  padding: 20px;
+}
+
+/* Mobile wrapper styles */
+.mobile-wrapper {
+  width: 100%;
+  max-width: 400px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Title styles */
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Paragraph styles */
+.paragraph {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Button styles */
+.button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button.primary {
+  background-color: #6c25ff;
+  color: white;
+}
+
+.button.primary:hover {
+  background-color: #5a1ad1;
+}
+
+.button.secondary {
+  background-color: #cee1ff;
+  color: #333;
+}
+
+.button.secondary:hover {
+  background-color: #b8d1fc;
+}
